@@ -1,0 +1,165 @@
+{
+  "jobs": [
+    {
+      "id": "2b23",
+      "companyName": "Wipro",
+      "role": "Full Stack Developer",
+      "location": "Bangalore",
+      "jobType": "Full Time",
+      "appliedVia": "Company Career Portal",
+      "appliedDate": "2025-05-21",
+      "techStack": "React, Node.js, Express, MongoDB, JWT Auth, TailwindCSS",
+      "status": "Interview scheduled",
+      "notes": "Revise MERN authentication flow, JWT refresh tokens, deployment on Vercel + Render, Refer about the company, Prepare HR common questions. Interview Scheduled on 26 th  November.",
+      "salary": "7–10 LPA",
+      "workmode": "Hybrid",
+      "interviewProgress": {
+        "onlineAssessment": true,
+        "machineTest": false,
+        "technicalRound": true,
+        "managerialRound": false,
+        "hrRound": false
+      }
+    },
+    {
+      "id": "15e8",
+      "companyName": "TCS",
+      "role": "Frontend Developer Intern",
+      "location": "Chennai",
+      "jobType": "Internship",
+      "appliedVia": "Naukri",
+      "appliedDate": "2025-06-17",
+      "techStack": "React, Redux, HTML, CSS, REST API",
+      "status": "Applied",
+      "notes": "Practice React router v6 navigation + Axios error handling + UI polish",
+      "salary": "15,000 – 25,000 per month",
+      "workmode": "On-site"
+    },
+    {
+      "id": "f8da",
+      "companyName": "EY (Ernst & Young)",
+      "role": "Data Analyst Intern",
+      "location": "Bangalore",
+      "jobType": "Internship",
+      "appliedVia": "LinkedIn",
+      "appliedDate": "2025-07-15",
+      "techStack": "Excel, Power BI, SQL",
+      "status": "Selected",
+      "notes": "Completed all interview rounds successfully. Received an internship offer letter. Joining scheduled for March 2025. Recruiter mentioned the possibility of full-time conversion based on performance.",
+      "salary": "20,000 – 30,000 per month",
+      "workmode": "Hybrid",
+      "interviewProgress": {
+        "onlineAssessment": true,
+        "machineTest": true,
+        "technicalRound": true,
+        "managerialRound": true,
+        "hrRound": true
+      }
+    },
+    {
+      "id": "978b",
+      "companyName": "Accenture",
+      "role": "Associate Software Engineer",
+      "location": "Hyderabad",
+      "jobType": "Full Time",
+      "appliedVia": "Company Website",
+      "appliedDate": "2025-09-17",
+      "techStack": "Java, Spring Boot, MySQL",
+      "status": "Interview scheduled",
+      "notes": "Cleared the online assessment. Technical interview scheduled for next week. Need to revise core Java and OOPs concepts. Recruiter also mentioned a behavioral interview after the technical round.",
+      "salary": "4.5 – 6 LPA",
+      "workmode": "Hybrid",
+      "interviewProgress": {
+        "onlineAssessment": true,
+        "machineTest": false,
+        "technicalRound": false,
+        "managerialRound": false,
+        "hrRound": false
+      }
+    },
+    {
+      "id": "e67b",
+      "companyName": "Capgemini",
+      "role": "Front-End Developer",
+      "location": "Pune",
+      "jobType": "Full Time",
+      "appliedVia": "Naukri",
+      "appliedDate": "2025-05-24",
+      "techStack": "React, HTML, CSS, JavaScript",
+      "status": "Rejected",
+      "notes": "Completed two interview rounds. The technical round went well but did not clear the managerial interview. Feedback received: improve problem-solving and discuss project architecture in more depth next time.",
+      "salary": "4 – 7 LPA",
+      "workmode": "On-site",
+      "interviewProgress": {
+        "onlineAssessment": true,
+        "machineTest": false,
+        "technicalRound": true,
+        "managerialRound": false,
+        "hrRound": false
+      }
+    },
+    {
+      "id": "c318",
+      "companyName": "Google",
+      "role": "Software Engineer",
+      "location": "Bangalore",
+      "jobType": "Full Time",
+      "appliedVia": "Google Careers",
+      "appliedDate": "2025-11-04",
+      "techStack": "Python, C++, Algorithms",
+      "status": "Applied",
+      "notes": "Application submitted successfully and under review. Expecting recruiter screening within 2–3 weeks. Continue practicing data structures and algorithm problems for upcoming coding rounds.",
+      "salary": "30 – 45 LPA",
+      "workmode": "Hybrid",
+      "interviewProgress": {
+        "onlineAssessment": true,
+        "machineTest": false,
+        "technicalRound": false,
+        "managerialRound": false,
+        "hrRound": false
+      }
+    },
+    {
+      "id": "75ba",
+      "companyName": "Microsoft",
+      "role": "Cloud Engineer",
+      "location": "Hyderabad",
+      "jobType": "Full Time",
+      "appliedVia": "Referral",
+      "appliedDate": "2025-06-16",
+      "techStack": "Azure, Docker, Kubernetes",
+      "status": "Interview done",
+      "notes": "Completed three rounds including system design and cloud infrastructure questions. HR informed that results will be announced soon. Should review networking concepts for similar future interviews.",
+      "workmode": "Hybrid",
+      "salary": "30 – 45 LPA",
+      "interviewProgress": {
+        "onlineAssessment": true,
+        "machineTest": true,
+        "technicalRound": true,
+        "managerialRound": false,
+        "hrRound": false
+      }
+    },
+    {
+      "id": "c51a",
+      "companyName": "TechNova Solutions",
+      "role": "Frontend Developer",
+      "location": "Bangalore",
+      "jobType": "Full-Time",
+      "appliedVia": "LinkedIn",
+      "appliedDate": "2025-06-17",
+      "techStack": "React, JavaScript, HTML, CSS",
+      "status": "Rejected",
+      "notes": "Received a rejection email after the second round. Feedback mentioned that while my basics were good, I need to improve problem-solving, strengthen React state management concepts, and explain my project architecture more confidently. I should also focus on writing optimized solutions during coding rounds and clearly describing API integration and error handling.",
+      "salary": "3 – 5.5 LPA",
+      "workmode": "On-site",
+      "interviewProgress": {
+        "onlineAssessment": true,
+        "machineTest": false,
+        "technicalRound": true,
+        "managerialRound": false,
+        "hrRound": false
+      }
+    }
+  ]
+}
